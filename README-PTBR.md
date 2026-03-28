@@ -1,6 +1,6 @@
 # MedicamentosApp
 
-App Android pessoal de lembretes de remédios criado durante uma emergência médica real. Dispara alarmes confiáveis mesmo em modo soneca (Doze), funciona completamente offline e não requer conta nem conexão com a internet.
+App Android pessoal de lembretes de remédios. Dispara alarmes confiáveis mesmo em modo soneca (Doze), funciona completamente offline e não requer conta nem conexão com a internet.
 
 ## Funcionalidades
 

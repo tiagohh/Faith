@@ -4,7 +4,7 @@
 
 # MedicamentosApp
 
-A personal Android medication reminder app built during a real medical emergency. Fires reliable alarms even in Doze mode, works fully offline, and requires no account or internet connection.
+A personal Android medication reminder app. Fires reliable alarms even in Doze mode, works fully offline, and requires no account or internet connection.
 
 ## Features
 
