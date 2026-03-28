@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24"
+    android:tint="#FFFFFF">
+    <!-- Pill / capsule shape -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M6.5,10L6.5,14C6.5,17.04 8.96,19.5 12,19.5C15.04,19.5 17.5,17.04 17.5,14L17.5,10C17.5,6.96 15.04,4.5 12,4.5C8.96,4.5 6.5,6.96 6.5,10ZM12,6.5C14.07,6.5 15.77,8.08 15.97,10L8.03,10C8.23,8.08 9.93,6.5 12,6.5ZM15.5,14C15.5,16.48 13.48,18.5 11,18.5L11,12L15.5,12L15.5,14ZM8.5,12L11,12L11,18.5C9.52,18.5 8.5,16.48 8.5,14L8.5,12Z" />
+</vector>
