@@ -27,6 +27,15 @@ class MedicationViewModel(application: Application) : AndroidViewModel(applicati
                 initialValue = emptyList()
             )
 
+    init {
+        // Garante que todos os alarmes ativos estão agendados ao abrir o app.
+        // Necessário após install fresco: os remédios pré-populados não têm alarmes
+        // até o próximo reboot. rescheduleAll() é idempotente (cancela e reagenda).
+        viewModelScope.launch {
+            AlarmScheduler.rescheduleAll(context, db)
+        }
+    }
+
     /**
      * Inserts a new medication along with its scheduled times, then schedules alarms.
      */
